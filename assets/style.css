@@ -63,11 +63,6 @@ column-set{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
 .menu-page a{display:block;width:max-content}
 .icon{width:1.2em;height:1.2em;display:block;fill:none;stroke:currentColor;stroke-width:2.4}
 
-/* moving image */
-.moving{padding-top:16.1rem}
-.moving media-item{width:44.7%;margin-bottom:4.2rem}
-.moving .text{font-size:1.12rem;padding-top:.6rem}
-
 /* shop */
 .shop{padding-top:14.27rem}
 .shop gallery-grid{gap:5rem 9rem;padding:0 8.4rem}
@@ -89,19 +84,17 @@ column-set{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
  .page{padding-top:11.49rem}
  .home{padding-top:9.24rem}
  .wide,.side,.shop{padding-top:12.4rem}
- .moving{padding-top:14rem}
  gallery-freeform::before{display:none}
  gallery-freeform{display:grid;gap:1.408rem}
  gallery-freeform media-item{position:relative;left:auto;top:auto;width:100%}
  gallery-grid,gallery-grid[columns="2"]{grid-template-columns:minmax(0,1fr);gap:1.67rem}
- .text,.moving .text,.shop .sub{font-size:1.62rem}
+ .text,.shop .sub{font-size:1.62rem}
  .note{max-width:none}
  column-set{display:block}
  column-unit+column-unit{margin-top:4rem}
  .side gallery-side{margin-top:4rem}
  .information .intro{padding-top:4rem;margin-bottom:4.5rem}
  .menu-page ul{left:2.15rem;top:7.6rem}
- .moving media-item{width:100%}
  .shop gallery-grid{padding:0;gap:4.6rem}
  .shop .name,.shop .sub,.shop .buy{margin-left:5rem}
 }

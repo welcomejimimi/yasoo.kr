@@ -1,9 +1,9 @@
-@font-face{font-family:"Archivo Narrow";src:url("fonts/archivo-narrow-700.woff2") format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"Noto Sans KR";src:url("fonts/noto-sans-kr-700.woff2") format("woff2");font-weight:700;font-display:swap}
-:root{--red:rgba(249,6,6,.85);--ink:rgba(11,11,11,.85);--pl:4.6rem;--pr:5rem;--font:"Archivo Narrow","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+@font-face{font-family:"Yasoo";src:url("fonts/yasoo.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Noto Sans KR";src:url("fonts/noto-sans-kr-500.woff2") format("woff2");font-weight:500;font-display:swap}
+:root{--red:rgba(249,6,6,.85);--ink:rgba(11,11,11,.85);--pl:4.6rem;--pr:5rem;--font:"Yasoo","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box}
 html{font-size:min(1.44vh,calc(1.44vw + 1.44px));-webkit-text-size-adjust:100%;scrollbar-gutter:stable}
-body{margin:0;background:#fff;color:var(--red);font-family:var(--font);font-weight:700;letter-spacing:.017em;-webkit-font-smoothing:auto}
+body{margin:0;background:#fff;color:var(--red);font-family:var(--font);font-weight:500;font-synthesis:none;letter-spacing:0;-webkit-font-smoothing:auto}
 a{color:inherit;text-decoration:none}
 a:active{opacity:.7}
 a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
@@ -13,6 +13,7 @@ img,video{display:block;width:100%;height:100%;object-fit:cover}
 /* pinned navigation */
 .pinned{position:fixed;inset:0 0 auto 0;height:0;z-index:399}
 .pinned .site-title,.page-title{position:absolute;left:var(--pl);font-size:3.705rem;line-height:1;white-space:nowrap}
+.page-title{font-size:min(3.705rem,calc((100vw - var(--pl) - var(--pr))/var(--em)))}
 .pinned .site-title{top:2.7rem}
 .pinned .menu-link{position:absolute;top:2.61rem;right:5.44rem;width:4.444rem;height:4.444rem}
 .pinned .menu-link svg{width:100%;height:100%;display:block;fill:currentColor}
@@ -29,7 +30,7 @@ gallery-freeform::before{content:"";display:block;padding-bottom:var(--h)}
 gallery-freeform media-item{position:absolute;left:calc(var(--x)*1cqw);top:calc(var(--y)*1cqw);width:calc(var(--s)*1cqw);z-index:var(--z)}
 media-item{position:relative}
 media-item .media{display:block;position:relative;aspect-ratio:var(--r);overflow:hidden}
-media-item .caption{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:94%;padding:5px 10px;background:red;color:rgba(255,255,255,.85);font-size:1.8rem;line-height:1.2;letter-spacing:.043em;opacity:0;transition:opacity .4s;pointer-events:none}
+media-item .caption{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:94%;padding:5px 10px;background:red;color:rgba(255,255,255,.85);font-size:1.8rem;line-height:1.2;letter-spacing:0;opacity:0;transition:opacity .4s;pointer-events:none}
 @media(hover:hover){media-item:hover .caption{opacity:1}}
 media-item a:focus-visible~.caption,media-item a:focus-visible .caption{opacity:1}
 
@@ -70,8 +71,8 @@ column-set{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
 /* shop */
 .shop{padding-top:14.27rem}
 .shop gallery-grid{gap:5rem 9rem;padding:0 8.4rem}
-.shop .name{color:var(--ink);font-size:2.07rem;line-height:1.1;letter-spacing:.03em;margin-top:2rem}
-.shop .sub{color:var(--ink);font-size:1.35rem;line-height:1.3;letter-spacing:.03em}
+.shop .name{color:var(--ink);font-size:2.07rem;line-height:1.1;margin-top:2rem}
+.shop .sub{color:var(--ink);font-size:1.35rem;line-height:1.3}
 .shop .buy{display:inline-flex;align-items:center;gap:.35em;margin-top:1.3rem;font-size:1.8rem}
 .shop .buy svg{width:1.15em;height:1.15em;fill:currentColor}
 
@@ -93,6 +94,7 @@ column-set{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
  gallery-freeform{display:grid;gap:1.408rem}
  gallery-freeform media-item{position:relative;left:auto;top:auto;width:100%}
  gallery-grid,gallery-grid[columns="2"]{grid-template-columns:minmax(0,1fr);gap:1.67rem}
+ .text,.moving .text,.shop .sub{font-size:1.62rem}
  .note{max-width:none}
  column-set{display:block}
  column-unit+column-unit{margin-top:4rem}

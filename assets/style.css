@@ -58,7 +58,17 @@ column-set{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
 .information .gap{margin-top:2.6em}
 
 /* menu */
-.menu-page ul{list-style:none;margin:0;padding:0;position:absolute;left:4.75rem;top:11.35rem;font-size:3.705rem;line-height:1.1}
+.menu-page ul{list-style:none;margin:0;padding:0}
+.menu{position:absolute;left:4.75rem;top:11.35rem;font-size:3.705rem;line-height:1.1}
+.menu>li+li{margin-top:.22em}
+.menu summary{display:flex;align-items:center;gap:.32em;width:max-content;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.chevron{width:.5em;height:.3em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;overflow:visible;transition:transform .25s}
+.menu details[open] .chevron{transform:rotate(180deg)}
+.menu details ul{padding:.35em 0 .45em 1.1em;font-size:.7em;line-height:1.5;color:var(--ink)}
+.menu details a{transition:color .2s}
+@media(hover:hover){.menu details a:hover{color:var(--red)}}
 .menu-page{padding-bottom:0;min-height:max(100vh,67rem)}
 .menu-page a{display:block;width:max-content}
 .icon{width:1.2em;height:1.2em;display:block;fill:none;stroke:currentColor;stroke-width:2.4}
@@ -94,10 +104,10 @@ column-set{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
  column-unit+column-unit{margin-top:4rem}
  .side gallery-side{margin-top:4rem}
  .information .intro{padding-top:4rem;margin-bottom:4.5rem}
- .menu-page ul{left:2.15rem;top:7.6rem}
+ .menu{left:2.15rem;top:7.6rem}
  .shop gallery-grid{padding:0;gap:4.6rem}
  .shop .name,.shop .sub,.shop .buy{margin-left:5rem}
 }
-@media(prefers-reduced-motion:reduce){.js media-item .media{opacity:1;transform:none}media-item .caption{transition:none}}
+@media(prefers-reduced-motion:reduce){.js media-item .media{opacity:1;transform:none}media-item .caption,.chevron{transition:none}}
 /* hide the 1px capture line some Instagram videos have at the edge */
 .media video{transform:scale(1.008)}

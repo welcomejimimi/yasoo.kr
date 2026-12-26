@@ -81,6 +81,19 @@ column-set{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
 .shop .buy{display:inline-flex;align-items:center;gap:.35em;margin-top:1.3rem;font-size:1.8rem}
 .shop .buy svg{width:1.15em;height:1.15em;fill:currentColor}
 
+/* wallpapers */
+.wallpapers{padding-bottom:6rem}
+.wallpapers .intro{margin-bottom:3.4rem}
+.wallpapers .ios{display:none}
+.is-ios .wallpapers .ios{display:block}
+.wallpapers gallery-grid{gap:4.6rem 2.8rem;align-items:start}
+.pair{display:flex;gap:.8rem}
+.pair media-item{flex:var(--r) 1 0;min-width:0}
+.wp .name{color:var(--ink);font-size:1.8rem;line-height:1.2;margin-top:1.3rem}
+.wp .get{display:flex;flex-wrap:wrap;gap:.3em 1.4em;margin-top:.6rem;font-size:1.8rem;line-height:1.3}
+.wp .get a{display:inline-flex;align-items:center;gap:.4em}
+.wp .get svg{width:.95em;height:.95em;fill:currentColor}
+
 /* scroll-in */
 .js media-item .media{opacity:0;transform:translateY(40px)}
 .js media-item.in .media{opacity:1;transform:none;transition:opacity .33s cubic-bezier(.45,.05,.33,1),transform 1s cubic-bezier(.45,.05,.33,1)}
@@ -107,6 +120,9 @@ column-set{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
  .menu{left:2.15rem;top:7.6rem}
  .shop gallery-grid{padding:0;gap:4.6rem}
  .shop .name,.shop .sub,.shop .buy{margin-left:5rem}
+ .wallpapers gallery-grid{gap:4rem}
+ .wp .get{font-size:2.1rem;gap:.3em 1.6em}
+ .wp .get a{padding:.25em 0}
 }
 @media(prefers-reduced-motion:reduce){.js media-item .media{opacity:1;transform:none}media-item .caption,.chevron{transition:none}}
 /* hide the 1px capture line some Instagram videos have at the edge */
